@@ -834,7 +834,7 @@ search_sub_dirs (url root) {
 ******************************************************************************/
 
 array<string> no_strings;
-hashmap<tree,int> dir_stamp (0);
+hashmap<tree,time_t> dir_stamp (0);
 hashmap<tree,bool> dir_is_dir (false);
 hashmap<tree,array<string> > dir_contents (no_strings);
 
